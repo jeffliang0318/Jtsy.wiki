@@ -4,9 +4,9 @@ Welcome to the Jtsy wiki!
 
 [Jtsy Heroku]() (still working...)
 
-+[MVP list]
-+[Schema]
-+[Routes]
-+[Sample State]
-+[Component Hierarchy]
-+[Wireframes]
+*[MVP list]
+*[Schema]
+*[Routes]
+*[Sample State]
+*[Component Hierarchy]
+*[Wireframes]
