@@ -5,7 +5,7 @@ Welcome to the Jtsy wiki!
 [Jtsy Heroku]() 
 
 
-+ [MVP list]()
+* [MVP list](https://github.com/jeffliang0318/Jtsy.wiki.git)
 + [Schema]()
 + [Routes]()
 + [Sample State]()
