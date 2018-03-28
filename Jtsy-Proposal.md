@@ -1,12 +1,13 @@
 Welcome to the Jtsy wiki!
 
-#Jtsy proposal
+# Jtsy proposal
 
-[Jtsy Heroku]() (still working...)
+[Jtsy Heroku]() 
 
-*[MVP list]
-*[Schema]
-*[Routes]
-*[Sample State]
-*[Component Hierarchy]
-*[Wireframes]
+
++ [MVP list]()
++ [Schema]()
++ [Routes]()
++ [Sample State]()
++ [Component Hierarchy]()
++ [Wireframes]()
