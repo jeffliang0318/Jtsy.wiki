@@ -11,12 +11,14 @@
    * Components:
      * `SessionButtonsContainer` + `SessionButtons`
         * State: `session` 
-      * `ProductSearchIndexContainer` + `ProductSearchIndex`
+     * `ProductSearchIndexContainer` + `ProductSearchIndex`
          * Route: `/#/`
          * State: `ui`
          * Components:
               * `ProductSearchIndex`
               * State: none(will be made with separate ajax)
+
+![index](https://github.com/jeffliang0318/Jtsy/blob/master/img/search.png)
 
 **Note:** All other components are rendered inside of `MainPage`
 ## ProductsList
@@ -26,16 +28,28 @@
    * Components:
      * `ProductsIndexItem`
         * State: `users[:id]`,`products[:id]`
+
+![index](https://github.com/jeffliang0318/Jtsy/blob/master/img/signedIn.png)
+
 * `ProductShowContainer` + `ProductShow`
    * Route: `/#/products/:productId`
    * State: `users[:id]`,`products[:id]`
+
+![index](https://github.com/jeffliang0318/Jtsy/blob/master/img/productShow.png)
+
 * `ProductFormContainer` + `ProductForm`
    * Route: `/#/products/new` and `/#/products/:productId/edit`
    * State: `errors.productForm`
+
+![index](https://github.com/jeffliang0318/Jtsy/blob/master/img/productCreate.png)
+
 ## Session
 * `SessionFormContainer` + `SessionForm`
    * Route: `/#/login` and `/#/signup`
    * State: `errors.login`
+
+![index](https://github.com/jeffliang0318/Jtsy/blob/master/img/login.png)
+
 ## User
 * `UserShowContainer` + `UserShow`
    * Route: `/#/users/:userId`
