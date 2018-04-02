@@ -11,6 +11,12 @@
    * Components:
      * `SessionButtonsContainer` + `SessionButtons`
         * State: `session` 
+* `ProductSearchIndexContainer` + `ProductSearchIndex`
+   * Route: `/#/`
+   * State: `ui`
+   * Components:
+        * `ProductSearchIndex`
+        * State: none(will be made with separate ajax)
 
 **Note:** All other components are rendered inside of `MainPage`
 ## ProductsList
@@ -37,10 +43,3 @@
    * Components:
         * `ProductsIndexItem`
            * State: `products[:id]`
-## ProductSearch
-* `ProductSearchIndexContainer` + `ProductSearchIndex`
-   * Route: `/#/`
-   * State: `ui`
-   * Components:
-        * `ProductSearchIndex`
-        * State: none(will be made with separate ajax)
