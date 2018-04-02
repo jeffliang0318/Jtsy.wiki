@@ -10,14 +10,14 @@
 * `products/:productId/edit`
 ## API Endpoints
 ### `users`
-* method:`GET` url:`/api/users/:userId` - return user info
+* method:`GET` url:`/api/users/:user_id` - return user info
 * method:`POST` url:`/api/users` - signin
 ### `session`
 * method:`POST` url:`/api/session` - login
 * method:`DELETE` url:`/api/session` - logout
 ### `products`
 * method:`GET /api/products` -index, return all products
-* method:`GET /api/products/:productId` -return product
+* method:`GET /api/products/:product_id` -return product
 * method:`POST /api/products` -create new item(for sell)
-* method:`PATCH /api/products/:productId/edit` update item info(quantity?)
-* method:`DELETE /api/products/:productId` (sold out)
+* method:`PATCH /api/products/:product_id/edit` update item info(quantity?)
+* method:`DELETE /api/products/:product_id` (sold out)
