@@ -3,19 +3,21 @@
 * `login`
 * `signup`
 * `home`(product list)
-* `user/:userId`
-* `user/:userId/shoppongCart`
-* `product/new`
-* `product/:productId`(product & reviews)
-* `product/:productId/edit`
+* `users/:userId`
+* `users/:userId/shoppongCart`
+* `products/new`
+* `products/:productId`(product & reviews)
+* `products/:productId/edit`
 ## API Endpoints
 ### `users`
-* method:`GET` url`/api/users`
-* method:`POST` url`/api/users`
-* method:`DELETE` url`/api/users`??
+* method:`GET` url:`/api/users/:userId` - return user info
+* method:`POST` url:`/api/users` - signin
+### `session`
+* method:`POST` url:`/api/session` - login
+* method:`DELETE` url:`/api/session` - logout
 ### `products`
-* method:`GET` url`/api/products` index
-* method:`GET` url`/api/products/productId` item&reviews?
-* method:`POST` url`/api/products` create new item(for sell)
-* method:`PATCH` url`/api/products/productId` update item info(quantity?)
-* method:`DELETE` url`/api/products` (sold out)
+* method:`GET /api/products` -index, return all products
+* method:`GET /api/products/:productId` -return product
+* method:`POST /api/products` -create new item(for sell)
+* method:`PATCH /api/products/:productId/edit` update item info(quantity?)
+* method:`DELETE /api/products/:productId` (sold out)
