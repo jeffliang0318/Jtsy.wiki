@@ -2,14 +2,12 @@
 ## Frontend Routes
 * `login`
 * `signup`
-* `home`(product list)
-* `users/:userId` (User profile and shoppingCart)
+* `home`(products list)
+* `users/:userId` (User profile)
+* `users/:userId/shoppingCart` (shoppingCart)
 * `products/new`
 * `products/:productId`(product)
 * `products/:productId/edit`
-* `products/:productId/reviews`(reviews)
-* `products/:productId/reviews/new`(add review)
-* `products/:productId/reviews/:reviewId/edit`(edit review)
 ## API Endpoints
 ### `users`
 * method:`GET` url:`/api/users/:user_id` - return user info
