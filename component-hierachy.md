@@ -41,7 +41,7 @@
    * Route: `/#/products/new` and `/#/products/:productId/edit`
    * State: `errors.productForm`
 
-![index](https://github.com/jeffliang0318/Jtsy/blob/master/img/productCreate.png)
+![index](https://github.com/jeffliang0318/Jtsy/blob/master/img/productForm.png)
 
 ## Session
 * `SessionFormContainer` + `SessionForm`
