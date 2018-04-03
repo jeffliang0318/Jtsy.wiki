@@ -35,8 +35,6 @@
 | column name  | data type | details          |
 | ------------- | ------------- | ---------------- |
 | `id`  | integer  | not null, primary key |
-| `shopping_cart_id` |	integer|indexed, foreign key|
-| `category_id` |	integer|indexed, foreign key|
 |`user_id`|	integer|not null, indexed, foreign key(seller)|
 |`img_url`|	string	|not null|
 |`title`|	string	|not null|
