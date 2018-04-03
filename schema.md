@@ -39,7 +39,7 @@
 | `shopping_cart_id` |	integer|indexed, foreign key|
 |`user_id`|	integer|not null, indexed, foreign key(seller)|
 |`title`|	string	|not null|
-|`description`|	string|	not null|
+|`description`|	text|	not null|
 |`quantity`|	integer|	not null, default 1|
 |`pirce`|float|	not null, minimum 0|
 |`created_at`|datetime|not null|
