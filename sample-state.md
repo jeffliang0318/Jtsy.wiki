@@ -49,7 +49,7 @@
         email: "katie@gmail.com"
       }
     },
-    shoppingCart: {
+    shoppingCarts: {
       1: {
         id: 1,
         userId:1
