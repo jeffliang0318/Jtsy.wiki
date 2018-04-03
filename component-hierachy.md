@@ -59,5 +59,5 @@
    * Route: `/#/users/:userId`
    * State: `users[:id]`,`products`
    * Components:
-        * `ProductsIndexItem`
+        * `ShoppingCartIndexItem`
            * State: `products[:id]`
