@@ -25,11 +25,11 @@
 | ------------- | ------------- | ---------------- |
 | `id`  | integer  | not null, primary key |
 | `user_id`  | integer  | not null, indexed, foreign key(buyer)  |
+| `product_id`  | integer  | allow null, indexed|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
 * belongs_to buyer `user_id` reference to `user`
-* `has_many` `shopping_items`
 * index on `user_id`
 
 ### Products
@@ -38,6 +38,7 @@
 | `id`  | integer  | not null, primary key |
 | `shopping_cart_id` |	integer|indexed, foreign key|
 |`user_id`|	integer|not null, indexed, foreign key(seller)|
+|`img_url`|	string	|not null|
 |`title`|	string	|not null|
 |`description`|	text|	not null|
 |`quantity`|	integer|	not null, default 1|
@@ -46,7 +47,6 @@
 |`updated_at`|datetime|not null|
 
 * `belongs_to` seller `user_id` reference to `user` 
-* `belongs_to` `shopping_cart` `shopping_cart_id` reference to `shopping_cart`
 * `has_many` reviews
 * index on `user_id`
 * index on `shopping_cart_id`
