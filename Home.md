@@ -10,4 +10,3 @@ Welcome to the Jtsy wiki!
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierachy)
-+ [Wireframes](wire-frame)
