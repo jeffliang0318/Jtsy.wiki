@@ -9,8 +9,8 @@
 | `username`  | string  | not null, indexed  |
 | `password_digest` |string | not null|
 | `session_token`|string|not null, indexed, unique|
-|`create_at`|datetime|not null|
-|`update_at`|datetime|not null|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
 * user `has_many` `sell_products` 
 * user `has_one` `shopping_cart`
@@ -25,8 +25,8 @@
 | ------------- | ------------- | ---------------- |
 | `id`  | integer  | not null, primary key |
 | `user_id`  | integer  | not null, indexed, foreign key(buyer)  |
-|`create_at`|datetime|not null|
-|`update_at`|datetime|not null|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
 * belongs_to buyer `user_id` reference to `user`
 * `has_many` `shopping_items`
@@ -42,8 +42,8 @@
 |`description`|	string|	not null|
 |`quantity`|	integer|	not null, default 1|
 |`pirce`|float|	not null, minimum 0|
-|`create_at`|datetime|not null|
-|`update_at`|datetime|not null|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
 * `belongs_to` seller `user_id` reference to `user` 
 * `belongs_to` `shopping_cart` `shopping_cart_id` reference to `shopping_cart`
@@ -60,8 +60,8 @@
 |`title`|	string|	not null|
 |`content`|	string|	allow_nil|
 |`score`|	integer|	not null, includes[1,2,3,4,5]|
-|`create_at`|datetime|not null|
-|`update_at`|datetime|not null|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
 * belongs_to product `product_id` reference to `product`
 * index on `user_id`
