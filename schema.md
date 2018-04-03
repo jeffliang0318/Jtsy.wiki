@@ -6,7 +6,7 @@
 | ------------- | ------------- | ---------------- |
 | `id` | integer  | not null, primary key |
 | `email`  | string  | not null, indexed, unique  |
-| `username`  | string  | not null, indexed  |
+| `name`  | string  | not null, indexed  |
 | `password_digest` |string | not null|
 | `session_token`|string|not null, indexed, unique|
 |`created_at`|datetime|not null|
@@ -14,9 +14,8 @@
 
 * user `has_many` `sell_products` 
 * user `has_one` `shopping_cart`
-* user `has_many` `shopping_items` through `shopping_cart`
+* user `has_many` `products` through `shopping_cart`
 * user `has_many` reviews through `shopping_items`
-* index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
@@ -37,12 +36,13 @@
 | ------------- | ------------- | ---------------- |
 | `id`  | integer  | not null, primary key |
 | `shopping_cart_id` |	integer|indexed, foreign key|
+| `category_id` |	integer|indexed, foreign key|
 |`user_id`|	integer|not null, indexed, foreign key(seller)|
 |`img_url`|	string	|not null|
 |`title`|	string	|not null|
 |`description`|	text|	not null|
 |`quantity`|	integer|	not null, default 1|
-|`pirce`|float|	not null, minimum 0|
+|`price`|float|	not null, minimum 0|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
