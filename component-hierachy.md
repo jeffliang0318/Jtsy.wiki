@@ -29,7 +29,7 @@
      * `ProductsIndexItem`
         * State: `users[:id]`,`products[:id]`
 
-![index](https://github.com/jeffliang0318/Jtsy/blob/master/img/signedIn.png)
+![index](https://github.com/jeffliang0318/Jtsy/blob/master/img/index.png)
 
 * `ProductShowContainer` + `ProductShow`
    * Route: `/#/products/:productId`
@@ -48,12 +48,15 @@
    * Route: `/#/login` and `/#/signup`
    * State: `errors.login`
 
-![index](https://github.com/jeffliang0318/Jtsy/blob/master/img/login.png)
+![index](https://github.com/jeffliang0318/Jtsy/blob/master/img/productForm.png)
 
 ## User
 * `UserShowContainer` + `UserShow`
    * Route: `/#/users/:userId`
    * State: `users[:id]`
+
+![index](https://github.com/jeffliang0318/Jtsy/blob/master/img/userShow.png)
+
 ## ShoppingCart
 * `ShoppingCartContainer` + `ShoppingCartIndex`
    * Route: `/#/users/:userId`
@@ -61,3 +64,5 @@
    * Components:
         * `ShoppingCartIndexItem`
            * State: `products[:id]`
+
+![index](https://github.com/jeffliang0318/Jtsy/blob/master/img/shoppingCart.png)
