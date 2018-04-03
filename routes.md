@@ -3,8 +3,7 @@
 * `login`
 * `signup`
 * `home`(product list)
-* `users/:userId`
-* `users/:userId/shoppongCart`
+* `users/:userId` (User profile and shoppingCart)
 * `products/new`
 * `products/:productId`(product)
 * `products/:productId/edit`
