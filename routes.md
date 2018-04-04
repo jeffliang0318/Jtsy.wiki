@@ -11,7 +11,7 @@
 ## API Endpoints
 ### `users`
 * method:`GET` url:`/api/users/:user_id` - return user info
-* method:`POST` url:`/api/users` - signin
+* method:`POST` url:`/api/users` - register
 ### `session`
 * method:`POST` url:`/api/session` - login
 * method:`DELETE` url:`/api/session` - logout
