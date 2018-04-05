@@ -2,7 +2,7 @@ Welcome to the Jtsy wiki!
 
 # Jtsy proposal
 
-[Jtsy Heroku]() 
+[Jtsy Heroku](https://jtsy.herokuapp.com/#/) 
 
 
 + [MVP list](mvp-list)
