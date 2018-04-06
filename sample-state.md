@@ -10,7 +10,7 @@
         description: "M14 nut",
         price: 2.25,
         quantity: 100,
-        usedId: 2,
+        userId: 2,
         shoppingCartId: 1
       },
       2: {
@@ -19,7 +19,7 @@
         description: "Head bolt",
         price: 3.99,
         quantity: 200,
-        usedId: 3,
+        userId: 3,
         shoppingCartId: 2
       },
       3: {
@@ -28,7 +28,7 @@
         description: "for linear motions use",
         price: 50.50,
         quantity: 15,
-        usedId: 3,
+        userId: 3,
         shoppingCartId: 1
       }
     },
@@ -50,18 +50,9 @@
       }
     },
     shoppingCarts: {
-      1: {
         id: 1,
-        userId:1
-      }
-      2: {
-        id: 2,
-        userId:2
-      },
-      3: {
-        id: 3,
-        userId:3
-      }
+        userId:1,
+        productId: 2,
     },
     reviews: {
       1: {
@@ -69,7 +60,7 @@
         title: "Awesome",
         content: "The quality is so good, I use this M14 nuts a lot, and they never fail me",
         score: 5,
-        usedId: 2,
+        userId: 2,
         productId: 1
       },
       2: {
@@ -77,7 +68,7 @@
         title: "SMOOTH!!",
         content: "this linear rails are perfect for my backyard projects!",
         score: 4,
-        usedId: 2,
+        userId: 2,
         productId: 3
       },
       3: {
@@ -85,7 +76,7 @@
         title: ".....",
         content: "only 5 out 20 works, something wrong with the thread",
         score: 2,
-        usedId: 2,
+        userId: 2,
         productId: 2
       }
     }
