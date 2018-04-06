@@ -47,7 +47,6 @@
 * `belongs_to` seller `user_id` reference to `user` 
 * `has_many` reviews
 * index on `user_id`
-* index on `shopping_cart_id`
 
 ### Reviews
 | column name  | data type | details          |
