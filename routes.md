@@ -4,7 +4,7 @@
 * `signup`
 * `home`(products list)
 * `users/:userId` (User profile)
-* `users/:userId/shoppingCart` (shoppingCart)
+* `shoppingCart`
 * `products/new`
 * `products/:productId`(product)
 * `products/:productId/edit`
