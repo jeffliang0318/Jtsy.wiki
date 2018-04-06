@@ -24,5 +24,5 @@
 ### `reviews`
 * method:`GET /api/products/:product_id/reviews` -all the reviews for the product
 * method:`POST /api/products/:product_id/reviews/new` -create review
-* method:`PATCH /api/products/:product_id/reviews/:review_id/edit` -edit review
-* method:`DELETE /api/products/:product_id/reviews/:review_id` -delete review
+* method:`PATCH /api/reviews/:review_id/edit` -edit review
+* method:`DELETE /api/reviews/:review_id` -delete review
